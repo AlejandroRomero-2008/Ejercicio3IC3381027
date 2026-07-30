@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio3IC3381027.Notas"
+             Title="Notas">
+    <StackLayout>
+        <Label 
+            
+    Margin="20.0,0,0,0"
+    Text="Welcome to INDEL"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+
+        <Label 
+    Margin="20.0,0,0,0"
+    Text="Ingresa el nombre del alumno"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+        <Entry 
+    x:Name="txtNombre"
+    Placeholder="Nombre"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+
+        <Label 
+   Margin="20.0,0,0,0"
+   Text="Ingresa las notas"
+   VerticalOptions="Center" 
+   HorizontalOptions="Center" />
+
+        <Label 
+    Text="Nota 1"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+
+        <Entry 
+    x:Name="Nota1Entry"
+    Placeholder="Nota 1"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+
+        <Label 
+    Text="Nota 2"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+
+        <Entry 
+    x:Name="Nota2Entry"
+    Placeholder="Nota 2"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+
+        <Label 
+    Text="Nota 3"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+
+        <Entry 
+    x:Name="Nota3Entry"
+    Placeholder="Nota 3"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+
+        <Label 
+    Text="Nota 4"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+
+        <Entry 
+    x:Name="Nota4Entry"
+    Placeholder="Nota 4"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+
+        <Label 
+    Text="Nota 5"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+
+        <Entry 
+    x:Name="Nota5Entry"
+    Placeholder="Nota 5"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+
+        <Button 
+    Text="Calcular Promedio"
+    Clicked="Button_Clicked"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+        
+        <Label
+    x:Name="lblPromedio"
+    Text=""
+   
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+    </StackLayout>
+</ContentPage>
